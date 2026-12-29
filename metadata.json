@@ -1,0 +1,6 @@
+{
+  "name": "Swara Enterprises",
+  "description": "Trusted mobile phone and accessories store near Dervan Fata, Sawarde, Ratnagiri. Smartphones, original accessories, phone exchange, pre-orders, and installation support since 2000.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
